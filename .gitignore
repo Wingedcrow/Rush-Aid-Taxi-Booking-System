@@ -1,0 +1,17 @@
+#suggested by reddit commits. 
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# DB Browser for SQLite project files
+*.sqbpro
+
+# SQLite temporary files
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Virtual environments
+.venv/
+venv/
