@@ -2,12 +2,11 @@ import hashlib
 import secrets
 from Database.database_connection import connect_database
 
-
 # Password hashing references used during development:
 # https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
 # https://docs.python.org/3/library/hashlib.html
 # https://www.geeksforgeeks.org/python/how-to-hash-passwords-in-python/
-# https://github.com/GerardRagbir/Uba
+# https://github.com/GerardRagbir/Uba  (Teacher Reference)
 # Create a password hash with a random salt rather than storing the original password.
 def hash_password(password):
     salt = secrets.token_hex(16)
