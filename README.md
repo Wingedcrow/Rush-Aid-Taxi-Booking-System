@@ -1,8 +1,6 @@
 # Rush-Aid-Taxi-Booking-System
 A medical taxi booking system centered on assisting customers travelling between medical facilities .Developed using Python, CustomTkinter and SQLite.
 
-Below will be the temporary README, as it will be built up further once the application has been reviewed. 
-
 ## How to run the application
 
 1. Make sure Python is installed on your computer.
